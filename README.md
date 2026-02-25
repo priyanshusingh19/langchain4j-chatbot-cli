@@ -60,5 +60,5 @@ You:
 
 ## Dependencies
 
-- [LangChain4j Google AI Gemini](https://docs.langchain4j.dev/integrations/language-models/google-gemini) (`dev.langchain4j:langchain4j-google-ai-gemini`)
+- [LangChain4j Google AI Gemini](https://docs.langchain4j.dev/integrations/language-models/google-ai-gemini) (`dev.langchain4j:langchain4j-google-ai-gemini`)
 - [Dotenv Java](https://github.com/cdimascio/dotenv-java) (`io.github.cdimascio:dotenv-java`)
